@@ -33,7 +33,7 @@ Building projects that solve practical problems.
 
 I'm always open to learning from other developers, collaborating on interesting projects, and exploring new opportunities.
 
-LinkedIn: [Your LinkedIn URL]
-Email: [Your Email]
+LinkedIn: https://www.linkedin.com/in/ankur-gupta-1532b4261/
+Email: wwwankurgupta824@gmail.com
 
 Always building. Always learning. One project at a time. 🚀
